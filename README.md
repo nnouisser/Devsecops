@@ -259,22 +259,7 @@ docker compose up -d
 **Tools:** Spring Boot Actuator, Micrometer, Prometheus, Grafana, Docker Compose.
 </details>
 
-## 🎓 Learning Outcomes
 
-- Implementing end-to-end CI/CD workflows.
-- Applying **Shift-Left Security** principles.
-- Detecting exposed secrets and container vulnerabilities.
-- Performing static code analysis with Quality Gates.
-- Managing Docker images and multi-container environments.
-- Monitoring application performance and health.
-
-## 🗺️ Roadmap
-
-- [ ] Add unit and integration tests with coverage reporting in SonarCloud
-- [ ] Add dependency scanning (e.g. OWASP Dependency-Check)
-- [ ] Add alerting rules (Prometheus Alertmanager)
-- [ ] Deploy automatically to a cloud or Kubernetes environment
-- [ ] Add DAST scanning (e.g. OWASP ZAP)
 
 ## 👤 Author
 
