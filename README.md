@@ -30,7 +30,7 @@
 - [Getting Started](#-getting-started)
 - [CI/CD Configuration](#-cicd-configuration)
 - [Monitoring](#-monitoring)
-- [Hands-on Work (TP1 → TP4)](#-hands-on-work-tp1--tp4)
+- [Implementation Phases](#-implementation-phases)
 - [Learning Outcomes](#-learning-outcomes)
 - [Roadmap](#-roadmap)
 - [Author](#-author)
@@ -41,7 +41,7 @@
 
 This project demonstrates a complete **DevSecOps workflow** applied to a **Java Spring Boot** application. Security is integrated at every stage of the software delivery lifecycle (**Shift-Left Security**), from source code to a monitored, containerized deployment.
 
-The project was built through four progressive practical assignments covering CI/CD automation, secret detection, container vulnerability scanning, static code analysis, and application observability.
+The project was built incrementally in four phases covering CI/CD automation, secret detection, container vulnerability scanning, static code analysis, and application observability.
 
 ## ✨ Key Features
 
@@ -205,10 +205,10 @@ docker compose up -d
 ![GitHub Actions Pipeline](docs/images/pipeline.png)
 -->
 
-## 🧪 Hands-on Work (TP1 → TP4)
+## 🧪 Implementation Phases
 
 <details>
-<summary><b>TP1 – CI/CD Pipeline and Docker</b></summary>
+<summary><b>Phase 1 – CI/CD Pipeline and Docker</b></summary>
 
 **Objective:** build and containerize a Spring Boot application and automate its build.
 
@@ -221,7 +221,7 @@ docker compose up -d
 </details>
 
 <details>
-<summary><b>TP2 – Pipeline Security with Gitleaks and Trivy</b></summary>
+<summary><b>Phase 2 – Pipeline Security with Gitleaks and Trivy</b></summary>
 
 **Objective:** integrate automated security checks into the pipeline.
 
@@ -234,7 +234,7 @@ docker compose up -d
 </details>
 
 <details>
-<summary><b>TP3 – Code Quality and Security Analysis with SonarCloud</b></summary>
+<summary><b>Phase 3 – Code Quality and Security Analysis with SonarCloud</b></summary>
 
 **Objective:** analyze source code quality, reliability and security.
 
@@ -247,7 +247,7 @@ docker compose up -d
 </details>
 
 <details>
-<summary><b>TP4 – Application Monitoring with Prometheus and Grafana</b></summary>
+<summary><b>Phase 4 – Application Monitoring with Prometheus and Grafana</b></summary>
 
 **Objective:** monitor the application and visualize performance metrics.
 
@@ -280,8 +280,6 @@ docker compose up -d
 
 **nnouisser**
 GitHub: [@nnouisser](https://github.com/nnouisser)
-
-> Academic / hands-on DevSecOps project.
 
 ---
 
