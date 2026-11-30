@@ -91,7 +91,7 @@ public class DemocyberApplication {
                         <div class="emoji">🎉 ✨</div>
                         <h1>BRAVO OUMA!</h1>
                         <div class="line"></div>
-                        <p>You did it! Keep shining and never stop learning.</p>
+                        <p>You did it! Keep ggg shining and never stop learning.</p>
                     </div>
                 </body>
                 </html>
